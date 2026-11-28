@@ -276,16 +276,17 @@
     .portrait-inner::before{inset:12px -10px -10px 12px}
   }
 
-  /* ---------- hero botanical accents (아로마 재료) ---------- */
+  /* ---------- hero natural materials (건조 허브·천연 소재) ---------- */
   .hero{overflow:hidden}
 
-  /* 히어로 감성 문구 옆 화사한 아로마 가지 */
+  /* 히어로 감성 문구 옆 올리브 가지 */
   .slogan-text{position:relative;display:inline-block;white-space:nowrap}
   .slogan-sprig{
-    position:absolute;left:calc(100% + 12px);top:-28px;
-    width:clamp(120px,11.6vw,170px);height:auto;
+    position:absolute;left:calc(100% + 14px);top:-26px;
+    width:clamp(104px,9.6vw,140px);height:auto;
     pointer-events:none;
-    transform:rotate(-5deg);transform-origin:10% 55%;
+    transform:rotate(-4deg);transform-origin:8% 60%;
+    opacity:.92;
   }
 
   .portrait-stage{position:relative}
@@ -293,48 +294,33 @@
   .bot{
     position:absolute;z-index:1;height:auto;display:block;
     pointer-events:none;
+    filter:saturate(.94) contrast(.98);
+    opacity:.96;
   }
-  /* 오른쪽 위 → 오른쪽 아래로 이어지는 유칼립투스·로즈마리 아치 */
-  .bot-arc{width:90%;right:-31%;top:-18%;transform:rotate(5deg)}
-  /* 타원 오른쪽 위 라벤더 다발 */
-  .bot-lav{width:40%;right:-19%;top:0;transform:rotate(8deg)}
-  /* 타원 오른쪽 아래 로즈 포인트 */
-  .bot-rose{width:34%;right:-21%;bottom:-4%;transform:rotate(-8deg)}
-  /* 왼쪽 아래 화사한 꽃·허브 묶음 */
-  .bot-cham{width:66%;left:-31%;bottom:-3%;transform:rotate(-4deg)}
-  .bot-oil{width:12%;left:-35%;bottom:-1%;transform:rotate(-9deg)}
+  /* 타원 위로 흐르는 유칼립투스 아치 */
+  .bot-euca{
+    width:116%;left:-9%;top:-17%;transform:rotate(-7deg);
+    -webkit-mask-image:linear-gradient(94deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 17%,rgba(0,0,0,.55) 28%,#000 44%);
+    mask-image:linear-gradient(94deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 17%,rgba(0,0,0,.55) 28%,#000 44%);
+  }
+  /* 왼쪽 아래로 흐르는 건조 라벤더 */
+  .bot-lav{width:50%;left:-15%;bottom:3%;transform:rotate(-15deg);opacity:.88;filter:saturate(.9) blur(.4px)}
+  /* 오른쪽 아래 앰버 오일병·강돌 */
+  .bot-still{width:26%;right:-17%;bottom:-1%;transform:rotate(2deg);filter:drop-shadow(0 5px 7px rgba(37,64,57,.16))}
   .portrait figcaption{position:relative;z-index:3}
 
   @media (max-width:880px){
-    .hero-grid{gap:60px}
-    .bot-arc{width:82%;right:-20%;top:-13%;transform:rotate(4deg)}
-    .bot-lav{width:34%;right:-11%;top:2%}
-    .bot-rose{width:30%;right:-13%;bottom:-3%}
-    .bot-cham{width:56%;left:-20%;bottom:-2%}
-    .bot-oil{width:11%;left:-24%;bottom:0}
-  }
-  @media (min-width:641px) and (max-width:880px){
-    .bot-arc{width:80%;right:-17%;top:-11%}
-    .bot-lav{width:32%;right:-8%;top:2%}
-    .bot-rose{width:28%;right:-10%;bottom:-2%}
-    .bot-cham{width:52%;left:-14%;bottom:-1%}
-    .bot-oil{width:10.5%;left:-18%;bottom:0}
+    .hero-grid{gap:64px}
+    .bot-euca{width:112%;left:-6%;top:-9%}
+    .bot-lav{width:50%;left:-12%;bottom:2%}
+    .bot-still{width:25%;right:-12%;bottom:0}
   }
   @media (max-width:640px){
-    .slogan-sprig{left:calc(100% + 3px);top:-19px;width:clamp(78px,21vw,108px)}
-    .bot-arc{width:74%;right:-10%;top:-9%}
-    .bot-lav{width:31%;right:-4%;top:3%}
-    .bot-rose{width:26%;right:-5%;bottom:-1%}
-    .bot-cham{width:52%;left:-8%;bottom:-1%}
-    .bot-oil{display:none}
+    .slogan-sprig{left:calc(100% + 4px);top:-17px;width:clamp(74px,20vw,100px)}
+    .bot-euca{width:108%;left:-4%;top:-8%}
+    .bot-lav{width:48%;left:-9%;bottom:2%}
+    .bot-still{width:23%;right:-8%;bottom:0}
   }
-  @media (max-width:420px){
-    .bot-arc{width:72%;right:-7%;top:-8%}
-    .bot-lav{width:29%;right:-1%;top:3%}
-    .bot-rose{width:25%;right:-2%;bottom:0}
-    .bot-cham{width:50%;left:-5%;bottom:0}
-  }
-
   /* ---------- aroma images ---------- */
   .aroma-gallery{padding:0 0 clamp(48px,7vw,84px)}
   .aroma-gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.2vw,26px);align-items:start}
@@ -672,7 +658,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="reveal hero-copy">
-        <p class="hero-slogan"><span class="slogan-text">향기는, 사랑입니다<img class="slogan-sprig" src="assets/botanicals/hero-slogan-mix.webp" width="820" height="401" alt="" aria-hidden="true" /></span></p>
+        <p class="hero-slogan"><span class="slogan-text">향기는, 사랑입니다<img class="slogan-sprig" src="assets/natura/olive-branch.webp" width="1169" height="728" alt="" aria-hidden="true" /></span></p>
         <h1>향기로 나를 돌보고<br />사랑하는 사람들을 <em>돌봅니다</em></h1>
         <p class="lead">
           ‘진주쌤의 아로마 향기살롱’은 에센셜 오일의 전통적인 지혜와 현대 아로마테라피 지식을 바탕으로
@@ -693,11 +679,9 @@
 
       <figure class="portrait reveal" style="animation-delay:.12s">
         <div class="portrait-stage">
-          <img class="bot bot-arc" src="assets/botanicals/hero-eucalyptus-arc.webp" width="552" height="820" alt="" aria-hidden="true" />
-          <img class="bot bot-lav" src="assets/botanicals/hero-lavender-bunch.webp" width="401" height="820" alt="" aria-hidden="true" />
-          <img class="bot bot-rose" src="assets/botanicals/hero-rose-bloom.webp" width="753" height="820" alt="" aria-hidden="true" />
-          <img class="bot bot-cham" src="assets/botanicals/hero-chamomile-bloom.webp" width="820" height="544" alt="" aria-hidden="true" />
-          <img class="bot bot-oil" src="assets/botanicals/hero-oil-accent.webp" width="591" height="820" alt="" aria-hidden="true" />
+          <img class="bot bot-euca" src="assets/natura/eucalyptus-arc.webp" width="1241" height="794" alt="" aria-hidden="true" />
+          <img class="bot bot-lav" src="assets/natura/lavender-stems.webp" width="1379" height="1028" alt="" aria-hidden="true" />
+          <img class="bot bot-still" src="assets/natura/amber-still-life.webp" width="714" height="774" alt="" aria-hidden="true" />
           <div class="portrait-inner">
             <div class="frame">
               <img src="profile.jpg" width="405" height="463" alt="아로마테라피 강사 박정연 프로필 사진" />
